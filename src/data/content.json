@@ -1,0 +1,98 @@
+{
+  "training": [
+    {
+      "id": 1,
+      "type": "youtube",
+      "title": "Introduction to DevOps",
+      "platform": "YouTube",
+      "category": "DevOps",
+      "description": "Learn the basics of DevOps, CI/CD pipelines, and infrastructure as code.",
+      "image": "https://images.unsplash.com/photo-1667372393119-c81c0cda1a29?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "link": "https://youtube.com",
+      "duration": "45 mins"
+    },
+    {
+      "id": 2,
+      "type": "udemy",
+      "title": "Mastering AWS Cloud",
+      "platform": "Udemy",
+      "category": "Cloud",
+      "description": "Comprehensive guide to Amazon Web Services services and architecture.",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "link": "https://udemy.com",
+      "rating": 4.8
+    },
+    {
+      "id": 3,
+      "type": "youtube",
+      "title": "React JS Crash Course",
+      "platform": "YouTube",
+      "category": "Web Dev",
+      "description": "Build modern web applications with React from scratch.",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "link": "https://youtube.com",
+      "duration": "1h 20m"
+    },
+    {
+      "id": 4,
+      "type": "udemy",
+      "title": "Complete Kubernetes Guide",
+      "platform": "Udemy",
+      "category": "DevOps",
+      "description": "Deploy and manage containerized applications with Kubernetes.",
+      "image": "https://images.unsplash.com/photo-1667372393119-c81c0cda1a29?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "link": "https://udemy.com",
+      "rating": 4.9
+    }
+  ],
+  "repairServices": [
+    {
+      "id": "r1",
+      "title": "Virus & Malware Removal",
+      "description": "Thorough scanning and removal of all types of viruses, spyware, and malware to restore security.",
+      "icon": "ShieldAlert",
+      "price": "$49.99"
+    },
+    {
+      "id": "r2",
+      "title": "Performance Tuning",
+      "description": "Optimization of your system to improve speed, boot times, and overall responsiveness.",
+      "icon": "Gauge",
+      "price": "$39.99"
+    },
+    {
+      "id": "r3",
+      "title": "OS Reinstallation",
+      "description": "Clean installation of Windows, macOS, or Linux to fix corruption and start fresh.",
+      "icon": "HardDrive",
+      "price": "$59.99"
+    },
+    {
+      "id": "r4",
+      "title": "Data Recovery",
+      "description": "Attempt to recover lost or deleted files from hard drives and USB storage.",
+      "icon": "Database",
+      "price": "$89.99"
+    }
+  ],
+  "freelance": [
+    {
+      "id": "f1",
+      "title": "Custom Web Development",
+      "description": "Building responsive, modern websites using React, Node.js, and other modern technologies.",
+      "tags": ["React", "Node.js", "Web"]
+    },
+    {
+      "id": "f2",
+      "title": "Cloud Infrastructure Setup",
+      "description": "Setting up secure and scalable cloud environments on AWS or Azure.",
+      "tags": ["AWS", "Terraform", "Cloud"]
+    },
+    {
+      "id": "f3",
+      "title": "CI/CD Pipeline Configuration",
+      "description": "Automating deployment workflows using GitHub Actions or Jenkins.",
+      "tags": ["DevOps", "CI/CD"]
+    }
+  ]
+}
